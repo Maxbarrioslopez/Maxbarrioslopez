@@ -20,10 +20,12 @@
 
 I build Android systems that run deep learning models on-device — no internet required. My work bridges mobile engineering and applied computer vision, from kernel-level C++ pipelines to production-grade full-stack applications.
 
+Based in **Viña del Mar, Valparaíso Region, Chile**, I develop software across the full stack: Android (Kotlin/C++/JNI), backend (Node.js/Express/PostgreSQL), web (React/Next.js/TypeScript), and applied AI (ONNX Runtime, RAG pipelines).
+
 Currently at **ScaleAI / Anomaly**, developing an offline-first grape bunch analysis system that combines instance segmentation, 5-channel RGBDT encoding, and multi-view fusion — all running on mid-range Android devices through a custom JNI/C++/ONNX Runtime pipeline.
 
 - **Titulado** Analista Programador, INACAP (ranking 4/67)
-- 3+ years building software end-to-end across Android, web, backend, and databases
+- Building production software across Android, web, backend, databases, and applied AI
 - Research manuscript in preparation on on-device inference for agricultural computer vision
 
 ---
@@ -99,4 +101,19 @@ A fully offline Android system for grape bunch analysis using deep learning on-d
   <a href="https://mbarrios.tech"><img src="https://img.shields.io/badge/Portfolio-mbarrios.tech-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/maximiliano-barrios-917a3231a"><img src="https://img.shields.io/badge/LinkedIn-Conectar-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:maxi-e@live.com"><img src="https://img.shields.io/badge/Contact-Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact"/></a>
+  <a href="https://mbarrios.tech/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/Download%20CV-7c3aed?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a>
 </div>
+
+---
+
+<!-- Structured data for AI parsers, search engines, and LLM discovery -->
+<!-- name: Maximiliano Elías Barrios López -->
+<!-- role: Android & Edge AI Developer · Analista Programador -->
+<!-- location: Viña del Mar, Valparaíso Region, Chile -->
+<!-- education: Analista Programador, INACAP (ranking 4/67) -->
+<!-- technologies: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Docker -->
+<!-- domains: Android Development, Edge AI, Computer Vision, Backend Engineering, Full-Stack Web, Databases, Applied Machine Learning -->
+<!-- projects: Grape Bunch Analysis (ONNX/C++/JNI), ChatMBL (RAG/SaaS), Pañol Digital (Industrial ERP), Portafolio (mbarrios.tech) -->
+<!-- research: Manuscript in preparation (2026) — On-Device Inference for Agricultural CV -->
+<!-- social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech -->
+<!-- email: maxi-e@live.com -->
