@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="40%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06b6d4"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="1200" height="300" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <g opacity="0.04">
+      <circle cx="120" cy="80" r="140" fill="#3b82f6"/>
+      <circle cx="1080" cy="240" r="160" fill="#8b5cf6"/>
+      <circle cx="600" cy="320" r="120" fill="#06b6d4"/>
+    </g>
+
+    <g opacity="0.06">
+      <line x1="0" y1="0" x2="1200" y2="300" stroke="#3b82f6" stroke-width="0.5"/>
+      <line x1="0" y1="60" x2="1200" y2="240" stroke="#3b82f6" stroke-width="0.4"/>
+      <line x1="0" y1="120" x2="1200" y2="180" stroke="#3b82f6" stroke-width="0.3"/>
+      <line x1="0" y1="300" x2="1200" y2="0" stroke="#8b5cf6" stroke-width="0.5"/>
+      <line x1="0" y1="240" x2="1200" y2="60" stroke="#8b5cf6" stroke-width="0.4"/>
+      <line x1="0" y1="180" x2="1200" y2="120" stroke="#8b5cf6" stroke-width="0.3"/>
+    </g>
+
+    <g opacity="0.08" stroke="#3b82f6" stroke-width="0.5" fill="none">
+      <rect x="60" y="35" width="6" height="6" rx="1"/>
+      <rect x="140" y="65" width="5" height="5" rx="1"/>
+      <rect x="220" y="30" width="4" height="4" rx="1"/>
+      <rect x="960" y="50" width="6" height="6" rx="1"/>
+      <rect x="1060" y="75" width="4" height="4" rx="1"/>
+      <rect x="1140" y="35" width="6" height="6" rx="1"/>
+      <rect x="90" y="240" width="5" height="5" rx="1"/>
+      <rect x="190" y="265" width="4" height="4" rx="1"/>
+      <rect x="1010" y="255" width="6" height="6" rx="1"/>
+      <rect x="1110" y="245" width="4" height="4" rx="1"/>
+    </g>
+
+    <g transform="translate(60, 95)" opacity="0.12">
+      <rect x="0" y="0" width="36" height="50" rx="5" fill="none" stroke="#3b82f6" stroke-width="1.2"/>
+      <rect x="6" y="6" width="24" height="28" rx="2" fill="none" stroke="#3b82f6" stroke-width="0.6"/>
+      <circle cx="18" cy="43" r="2.5" fill="none" stroke="#3b82f6" stroke-width="0.6"/>
+    </g>
+
+    <g transform="translate(1090, 85)" opacity="0.1">
+      <circle cx="22" cy="22" r="18" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+      <circle cx="22" cy="22" r="7" fill="none" stroke="#8b5cf6" stroke-width="0.6"/>
+    </g>
+
+    <g transform="translate(1110, 175)" opacity="0.08">
+      <rect x="0" y="0" width="36" height="24" rx="3" fill="none" stroke="#06b6d4" stroke-width="0.8"/>
+      <path d="M4,20 L12,8 L18,14 L26,4 L32,10" fill="none" stroke="#06b6d4" stroke-width="0.8"/>
+    </g>
+
+    <rect x="0" y="290" width="1200" height="10" fill="url(#accent)" opacity="0.7"/>
+
+    <text x="600" y="108" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#f1f5f9" letter-spacing="-0.5">
+      Maximiliano Barrios
+    </text>
+
+    <text x="600" y="148" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="url(#accent2)" letter-spacing="2.5">
+      Analista Programador — INACAP
+    </text>
+
+    <text x="600" y="190" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8" letter-spacing="1.2">
+      Android  ·  IA Aplicada  ·  Backend  ·  Bases de Datos  ·  Desarrollo Web
+    </text>
+
+    <g transform="translate(600, 262)" opacity="0.5">
+      <text x="0" y="0" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12" fill="#64748b" letter-spacing="1">
+        Viña del Mar, Chile  ·  mbarrios.tech
+      </text>
+    </g>
+  </g>
+</svg>
