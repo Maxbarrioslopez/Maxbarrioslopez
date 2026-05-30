@@ -46,15 +46,23 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 <br/>
 <img src="assets/logos/profile.png" alt="Maximiliano Barrios" width="160" style="border-radius: 50%; border: 3px solid #8b5cf6;"/>
 
-<br/><br/>
-
-<img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=Maxbarrioslopez&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=0b1120&title_color=8b5cf6&text_color=94a3b8" alt="Lenguajes más usados" width="100%"/>
-
 <br/>
 
-<img src="https://img.shields.io/badge/Android-22c55e?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-<img src="https://img.shields.io/badge/ONNX%20Edge-8b5cf6?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
-<img src="https://img.shields.io/badge/Full%20Stack-3b82f6?style=for-the-badge&logo=typescript&logoColor=white" alt="Full Stack"/>
+<img src="https://img.shields.io/github/followers/Maxbarrioslopez?label=Seguidores&style=for-the-badge&logo=github&logoColor=white&color=8b5cf6" alt="Seguidores"/>
+<img src="https://img.shields.io/github/stars/Maxbarrioslopez?label=Estrellas&style=for-the-badge&logo=github&logoColor=white&color=8b5cf6" alt="Estrellas"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+<img src="https://img.shields.io/badge/ONNX_Runtime-8B5CF6?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 
 </td>
 </tr>
@@ -284,8 +292,14 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 <br/>
 
 <p align="center">
-  <img src="https://gh-readme-stats.vercel.app/api?username=Maxbarrioslopez&show_icons=true&theme=transparent&hide_border=true&bg_color=0b1120&title_color=8b5cf6&text_color=e2e8f0&icon_color=8b5cf6" alt="Estadísticas de GitHub" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Maxbarrioslopez&theme=transparent&hide_border=true&background=0b1120&stroke=334155&ring=8b5cf6&fire=8b5cf6&currStreakNum=e2e8f0&sideNums=94a3b8&currStreakLabel=8b5cf6&sideLabels=64748b&dates=64748b" alt="Racha de contribuciones" height="180"/>
+  <a href="https://github.com/Maxbarrioslopez"><img src="https://img.shields.io/github/followers/Maxbarrioslopez?label=Seguidores&style=for-the-badge&logo=github&logoColor=white&color=1e293b" alt="Seguidores"/></a>
+  <a href="https://github.com/Maxbarrioslopez"><img src="https://img.shields.io/github/stars/Maxbarrioslopez?label=Estrellas&style=for-the-badge&logo=github&logoColor=white&color=1e293b" alt="Estrellas"/></a>
+  <a href="https://github.com/Maxbarrioslopez?tab=repositories"><img src="https://img.shields.io/badge/Repos-29-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/></a>
+  <a href="https://github.com/Maxbarrioslopez/Maxbarrioslopez/commits/main"><img src="https://img.shields.io/github/last-commit/Maxbarrioslopez/Maxbarrioslopez?label=%C3%9Altimo%20commit&style=for-the-badge&color=1e293b&logo=github&logoColor=white" alt="Último commit"/></a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Maxbarrioslopez&theme=transparent&hide_border=true&background=0b1120&stroke=334155&ring=8b5cf6&fire=8b5cf6&currStreakNum=e2e8f0&sideNums=94a3b8&currStreakLabel=8b5cf6&sideLabels=64748b&dates=64748b" alt="Racha de contribuciones" height="160"/>
 </p>
 
 <br/>
