@@ -30,8 +30,8 @@ Con base en **Viña del Mar, Región de Valparaíso, Chile**, construyo software
 |---|---|
 | 📱 **Android & Edge AI** | Kotlin, C++/JNI, ONNX Runtime, OpenCV |
 | 🌐 **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
-| ⚙️ **Backend** | Node.js, Express, Prisma, PostgreSQL, Redis |
-| 🗄️ **Bases de Datos** | PostgreSQL, SQLite, Redis, Prisma ORM |
+| ⚙️ **Backend** | Node.js, Express, Prisma, PostgreSQL, Redis, Mongoose |
+| 🗄️ **Bases de Datos** | PostgreSQL, MongoDB, SQLite, Redis, Prisma ORM |
 | 🚀 **DevOps** | Docker, Linux, Git, Vercel |
 
 Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análisis de racimos de uva con segmentación de instancias, codificación RGBDT de 5 canales y fusión multi-vista — todo en dispositivos Android de gama media mediante un pipeline JNI/C++/ONNX Runtime.
@@ -271,6 +271,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
@@ -308,7 +309,7 @@ nombre: Maximiliano Elías Barrios López
 titulo: Analista Programador — INACAP
 ubicacion: Viña del Mar, Región de Valparaíso, Chile
 formacion: Analista Programador, INACAP (ranking 4/67)
-tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Docker, Redis, Tailwind CSS
+tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, Redis, Tailwind CSS, Mongoose
 areas: Desarrollo Android, Edge AI, Visión Computacional, Ingeniería Backend, Desarrollo Web Full-Stack, Bases de Datos, Machine Learning Aplicado, Sistemas Offline-First
 proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI), chatflow-ai-saas (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
