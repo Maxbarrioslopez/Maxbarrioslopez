@@ -48,7 +48,7 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxbarrioslopez&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=0b1120&title_color=8b5cf6&text_color=94a3b8" alt="Lenguajes más usados" width="100%"/>
+<img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=Maxbarrioslopez&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=0b1120&title_color=8b5cf6&text_color=94a3b8" alt="Lenguajes más usados" width="100%"/>
 
 <br/>
 
@@ -284,7 +284,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Maxbarrioslopez&show_icons=true&theme=transparent&hide_border=true&bg_color=0b1120&title_color=8b5cf6&text_color=e2e8f0&icon_color=8b5cf6" alt="Estadísticas de GitHub" height="180"/>
+  <img src="https://gh-readme-stats.vercel.app/api?username=Maxbarrioslopez&show_icons=true&theme=transparent&hide_border=true&bg_color=0b1120&title_color=8b5cf6&text_color=e2e8f0&icon_color=8b5cf6" alt="Estadísticas de GitHub" height="180"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Maxbarrioslopez&theme=transparent&hide_border=true&background=0b1120&stroke=334155&ring=8b5cf6&fire=8b5cf6&currStreakNum=e2e8f0&sideNums=94a3b8&currStreakLabel=8b5cf6&sideLabels=64748b&dates=64748b" alt="Racha de contribuciones" height="180"/>
 </p>
 
