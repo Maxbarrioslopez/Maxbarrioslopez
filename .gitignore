@@ -1,0 +1,6 @@
+# Audit docs — no públicos
+.audit-backup/
+
+# opencode
+opencode.json
+.od-skills/

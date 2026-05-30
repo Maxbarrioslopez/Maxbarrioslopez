@@ -1,89 +1,264 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f172a"/>
-      <stop offset="40%" style="stop-color:#1e293b"/>
-      <stop offset="100%" style="stop-color:#0f172a"/>
+    <!-- Background gradient with depth -->
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="25%" stop-color="#111827"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="75%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#3b82f6"/>
-      <stop offset="50%" style="stop-color:#8b5cf6"/>
-      <stop offset="100%" style="stop-color:#06b6d4"/>
+
+    <!-- Mesh gradient overlay -->
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Accent gradients -->
+    <linearGradient id="accentH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="35%" stop-color="#6366f1"/>
+      <stop offset="65%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
     </linearGradient>
-    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#06b6d4"/>
-      <stop offset="100%" style="stop-color:#3b82f6"/>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+
+    <!-- Glass effect -->
+    <linearGradient id="glassLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Domain icon gradients -->
+    <linearGradient id="iconAndroid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="iconAI" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="iconBackend" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="iconDB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="iconWeb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+
     <clipPath id="rounded">
-      <rect width="1200" height="300" rx="12" ry="12"/>
+      <rect width="1200" height="340" rx="16" ry="16"/>
     </clipPath>
+
+    <!-- Grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#3b82f6" stroke-width="0.3" opacity="0.04"/>
+    </pattern>
+
+    <!-- Noise filter -->
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="0.03"/>
+        <feFuncG type="linear" slope="0.03"/>
+        <feFuncB type="linear" slope="0.03"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <g clip-path="url(#rounded)">
-    <rect width="1200" height="300" fill="url(#bg)"/>
+    <!-- Background -->
+    <rect width="1200" height="340" fill="url(#bgMain)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
 
+    <!-- Glow orbs -->
+    <rect width="1200" height="340" fill="url(#glow1)"/>
+    <rect width="1200" height="340" fill="url(#glow2)"/>
+    <rect width="1200" height="340" fill="url(#glow3)"/>
+
+    <!-- Noise texture -->
+    <rect width="1200" height="340" fill="url(#bgMain)" filter="url(#noise)" opacity="0.5"/>
+
+    <!-- Decorative floating shapes -->
     <g opacity="0.04">
-      <circle cx="120" cy="80" r="140" fill="#3b82f6"/>
-      <circle cx="1080" cy="240" r="160" fill="#8b5cf6"/>
-      <circle cx="600" cy="320" r="120" fill="#06b6d4"/>
+      <!-- Top-left geometric -->
+      <circle cx="80" cy="60" r="100" fill="none" stroke="#3b82f6" stroke-width="1.5"/>
+      <circle cx="80" cy="60" r="70" fill="none" stroke="#3b82f6" stroke-width="0.5"/>
+      <!-- Bottom-right geometric -->
+      <circle cx="1120" cy="280" r="120" fill="none" stroke="#8b5cf6" stroke-width="1.5"/>
+      <circle cx="1120" cy="280" r="80" fill="none" stroke="#8b5cf6" stroke-width="0.5"/>
+      <!-- Center accent -->
+      <circle cx="600" cy="200" r="140" fill="none" stroke="#06b6d4" stroke-width="0.5" stroke-dasharray="4 8"/>
     </g>
 
-    <g opacity="0.06">
-      <line x1="0" y1="0" x2="1200" y2="300" stroke="#3b82f6" stroke-width="0.5"/>
-      <line x1="0" y1="60" x2="1200" y2="240" stroke="#3b82f6" stroke-width="0.4"/>
-      <line x1="0" y1="120" x2="1200" y2="180" stroke="#3b82f6" stroke-width="0.3"/>
-      <line x1="0" y1="300" x2="1200" y2="0" stroke="#8b5cf6" stroke-width="0.5"/>
-      <line x1="0" y1="240" x2="1200" y2="60" stroke="#8b5cf6" stroke-width="0.4"/>
-      <line x1="0" y1="180" x2="1200" y2="120" stroke="#8b5cf6" stroke-width="0.3"/>
+    <!-- Subtle dots scattered -->
+    <g fill="#3b82f6" opacity="0.08">
+      <circle cx="45" cy="45" r="2"/>
+      <circle cx="145" cy="25" r="1.2"/>
+      <circle cx="255" cy="55" r="1.5"/>
+      <circle cx="355" cy="35" r="1"/>
+      <circle cx="455" cy="50" r="1.8"/>
+      <circle cx="745" cy="30" r="1.3"/>
+      <circle cx="855" cy="45" r="1"/>
+      <circle cx="955" cy="25" r="1.6"/>
+      <circle cx="1055" cy="50" r="1.2"/>
+      <circle cx="1155" cy="35" r="1.8"/>
+      <circle cx="35" cy="295" r="1.4"/>
+      <circle cx="135" cy="310" r="1"/>
+      <circle cx="235" cy="290" r="1.7"/>
+      <circle cx="335" cy="315" r="1.2"/>
+      <circle cx="435" cy="295" r="1"/>
+      <circle cx="765" cy="305" r="1.5"/>
+      <circle cx="865" cy="290" r="1.1"/>
+      <circle cx="965" cy="310" r="1.4"/>
+      <circle cx="1065" cy="295" r="1"/>
+      <circle cx="1165" cy="315" r="1.6"/>
     </g>
 
-    <g opacity="0.08" stroke="#3b82f6" stroke-width="0.5" fill="none">
-      <rect x="60" y="35" width="6" height="6" rx="1"/>
-      <rect x="140" y="65" width="5" height="5" rx="1"/>
-      <rect x="220" y="30" width="4" height="4" rx="1"/>
-      <rect x="960" y="50" width="6" height="6" rx="1"/>
-      <rect x="1060" y="75" width="4" height="4" rx="1"/>
-      <rect x="1140" y="35" width="6" height="6" rx="1"/>
-      <rect x="90" y="240" width="5" height="5" rx="1"/>
-      <rect x="190" y="265" width="4" height="4" rx="1"/>
-      <rect x="1010" y="255" width="6" height="6" rx="1"/>
-      <rect x="1110" y="245" width="4" height="4" rx="1"/>
+    <!-- Glass divider lines -->
+    <rect x="0" y="0" width="1200" height="1" fill="url(#glassLine)"/>
+    <rect x="0" y="339" width="1200" height="1" fill="url(#glassLine)"/>
+
+    <!-- === LEFT SIDE: Avatar placeholder / initial === -->
+    <g transform="translate(60, 60)">
+      <!-- Avatar ring glow -->
+      <circle cx="55" cy="55" r="62" fill="none" stroke="#3b82f6" stroke-width="0.5" opacity="0.2"/>
+      <circle cx="55" cy="55" r="58" fill="#1e293b" stroke="url(#accentH)" stroke-width="2.5"/>
+      <!-- Initial -->
+      <text x="55" y="77" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="48" font-weight="700" fill="url(#accentText)">M</text>
     </g>
 
-    <g transform="translate(60, 95)" opacity="0.12">
-      <rect x="0" y="0" width="36" height="50" rx="5" fill="none" stroke="#3b82f6" stroke-width="1.2"/>
-      <rect x="6" y="6" width="24" height="28" rx="2" fill="none" stroke="#3b82f6" stroke-width="0.6"/>
-      <circle cx="18" cy="43" r="2.5" fill="none" stroke="#3b82f6" stroke-width="0.6"/>
+    <!-- === NAME & TITLE === -->
+    <g transform="translate(195, 72)">
+      <text x="0" y="0" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.8">Maximiliano Barrios</text>
+      <text x="0" y="42" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" fill="url(#accentText)" letter-spacing="2.5">ANALISTA PROGRAMADOR · INACAP</text>
     </g>
 
-    <g transform="translate(1090, 85)" opacity="0.1">
-      <circle cx="22" cy="22" r="18" fill="none" stroke="#8b5cf6" stroke-width="1"/>
-      <circle cx="22" cy="22" r="7" fill="none" stroke="#8b5cf6" stroke-width="0.6"/>
+    <!-- === SUBTITLE: DOMAIN ICONS === -->
+    <g transform="translate(195, 140)">
+      <!-- Android -->
+      <g transform="translate(0, 0)">
+        <rect x="-8" y="-8" width="36" height="36" rx="8" fill="#1e293b" stroke="#22c55e" stroke-width="0.6" opacity="0.6"/>
+        <text x="10" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#22c55e">A</text>
+      </g>
+      <text x="38" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8">Android</text>
+
+      <!-- AI -->
+      <g transform="translate(140, 0)">
+        <rect x="-8" y="-8" width="36" height="36" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="0.6" opacity="0.6"/>
+        <text x="10" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#a855f7">AI</text>
+      </g>
+      <text x="178" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8">IA Aplicada</text>
+
+      <!-- Backend -->
+      <g transform="translate(310, 0)">
+        <rect x="-8" y="-8" width="36" height="36" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="0.6" opacity="0.6"/>
+        <text x="10" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#3b82f6">B</text>
+      </g>
+      <text x="348" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8">Backend</text>
+
+      <!-- DB -->
+      <g transform="translate(460, 0)">
+        <rect x="-8" y="-8" width="36" height="36" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="0.6" opacity="0.6"/>
+        <text x="10" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f59e0b">DB</text>
+      </g>
+      <text x="498" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8">Bases de Datos</text>
+
+      <!-- Web -->
+      <g transform="translate(640, 0)">
+        <rect x="-8" y="-8" width="36" height="36" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="0.6" opacity="0.6"/>
+        <text x="10" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#06b6d4">W</text>
+      </g>
+      <text x="678" y="14" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#94a3b8">Desarrollo Web</text>
     </g>
 
-    <g transform="translate(1110, 175)" opacity="0.08">
-      <rect x="0" y="0" width="36" height="24" rx="3" fill="none" stroke="#06b6d4" stroke-width="0.8"/>
-      <path d="M4,20 L12,8 L18,14 L26,4 L32,10" fill="none" stroke="#06b6d4" stroke-width="0.8"/>
-    </g>
-
-    <rect x="0" y="290" width="1200" height="10" fill="url(#accent)" opacity="0.7"/>
-
-    <text x="600" y="108" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#f1f5f9" letter-spacing="-0.5">
-      Maximiliano Barrios
-    </text>
-
-    <text x="600" y="148" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="url(#accent2)" letter-spacing="1.5">
-      Analista Programador — INACAP
-    </text>
-
-    <text x="600" y="190" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="16" fill="#94a3b8" letter-spacing="1.2">
-      Android  ·  IA Aplicada  ·  Backend  ·  Bases de Datos  ·  Desarrollo Web
-    </text>
-
-    <g transform="translate(600, 262)" opacity="0.6">
-      <text x="0" y="0" text-anchor="middle" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" fill="#94a3b8" letter-spacing="1">
-        Viña del Mar, Valparaíso, Chile  ·  mbarrios.tech
+    <!-- === TAGLINE === -->
+    <g transform="translate(195, 207)">
+      <rect x="-12" y="-6" width="780" height="1" fill="#334155" opacity="0.5"/>
+      <text x="0" y="30" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15" fill="#64748b" letter-spacing="0.5">
+        Construyendo soluciones inteligentes desde el backend hasta el dispositivo móvil
       </text>
     </g>
+
+    <!-- === LOCATION + WEBSITE (bottom bar) === -->
+    <g transform="translate(60, 290)">
+      <!-- Location -->
+      <g transform="translate(0, 0)">
+        <circle cx="6" cy="-3" r="6" fill="#ef4444" opacity="0.8"/>
+        <circle cx="6" cy="-3" r="3" fill="#ef4444"/>
+        <text x="20" y="4" font-family="'SF Pro Display', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" fill="#94a3b8" letter-spacing="0.5">Viña del Mar, Valparaíso, Chile</text>
+      </g>
+
+      <!-- Website -->
+      <g transform="translate(320, 0)">
+        <text x="0" y="4" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" fill="#64748b">mbarrios.tech</text>
+        <line x1="0" y1="10" x2="90" y2="10" stroke="#3b82f6" stroke-width="0.5" opacity="0.3"/>
+      </g>
+
+      <!-- Email -->
+      <g transform="translate(500, 0)">
+        <text x="0" y="4" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" fill="#64748b">maxibarriosl@gmail.com</text>
+        <line x1="0" y1="10" x2="200" y2="10" stroke="#3b82f6" stroke-width="0.5" opacity="0.3"/>
+      </g>
+    </g>
+
+    <!-- === RIGHT DECORATIVE: Code bracket art === -->
+    <g transform="translate(990, 50)" opacity="0.05">
+      <text font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" fill="#3b82f6" letter-spacing="1">
+        <tspan x="0" dy="0">&lt;dev&gt;</tspan>
+      </text>
+      <g opacity="0.03">
+        <line x1="0" y1="30" x2="120" y2="30" stroke="#3b82f6" stroke-width="1" stroke-dasharray="2 4"/>
+      </g>
+      <text font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" fill="#8b5cf6" letter-spacing="1">
+        <tspan x="15" dy="20">const build =</tspan>
+        <tspan x="15" dy="18">  async () =&gt; {</tspan>
+      </text>
+      <g opacity="0.03">
+        <line x1="0" y1="90" x2="120" y2="90" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="2 4"/>
+      </g>
+      <text font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" fill="#06b6d4" letter-spacing="1">
+        <tspan x="0" dy="25">  &lt;/dev&gt;</tspan>
+      </text>
+    </g>
+
+    <!-- === BOTTOM ACCENT BAR === -->
+    <rect x="0" y="338" width="1200" height="2" fill="url(#accentH)" opacity="0.6"/>
+    <rect x="0" y="338" width="1200" height="2" fill="url(#accentH)" opacity="0.3" filter="url(#glow)"/>
   </g>
 </svg>
