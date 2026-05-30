@@ -87,7 +87,7 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 </p>
 
 <p align="center">
-  <a href="assets/diagrams/pipeline_arquitectura.svg"><img src="https://img.shields.io/badge/📐_Ver_Arquitectura-1e293b?style=flat-square" alt="Arquitectura"/></a>
+  <a href="assets/diagrams/pipeline_arquitectura.svg"><img src="https://img.shields.io/badge/Ver_Arquitectura-1e293b?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="Arquitectura"/></a>
   <a href="https://github.com/Maxbarrioslopez/grape-berry-estimation-demo-v2"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square" alt="Explorar"/></a>
 </p>
 
@@ -105,7 +105,7 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 
 Plataforma multiinquilino con pipeline RAG completo (PDF/DOCX/CSV/HTML → fragmentación → embedding → almacenamiento → búsqueda semántica), 6 colas de trabajo asíncronas (BullMQ/Redis), 22 modelos Prisma, WebSocket en tiempo real y 14 plantillas industriales. Arquitectura monorepo modular con moderación de contenido.
 
-<a href="https://github.com/Maxbarrioslopez/chatmbl"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
+<a href="https://github.com/Maxbarrioslopez/chatflow-ai-saas"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
 
 </td>
 </tr>
@@ -145,24 +145,6 @@ Portafolio bilingüe con accesibilidad WCAG, datos estructurados JSON-LD (Person
 </table>
 
 <br/>
-
-<h2 align="center">📱 App Android — Capturas</h2>
-
-<p align="center">
-  <sub>Flujo completo: acuerdo → login → formulario → captura → inferencia → métricas → historial</sub>
-</p>
-
-<p align="center">
-  <img src="assets/demo/app_uvas_full_demo.gif" alt="Demo completa 10 pasos" width="160"/>
-  <img src="assets/screenshots/15_proceso_resultado_racimo_completo.webp" alt="Inferencia resultado" width="146"/>
-  <img src="assets/screenshots/16_proceso_detalle_metricas_racimo.webp" alt="Métricas del racimo" width="146"/>
-  <img src="assets/screenshots/19_historial_lotes.webp" alt="Historial" width="146"/>
-  <img src="assets/screenshots/20_historial_detalle_lote.webp" alt="Detalle lote" width="146"/>
-</p>
-
-<p align="center">
-  <a href="assets/screenshots/"><img src="https://img.shields.io/badge/📸_Ver_todas_las_capturas_(22)-1e293b?style=flat-square" alt="Todas las capturas"/></a>
-</p>
 
 <br/>
 
@@ -268,7 +250,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 </table>
 
 <p align="center">
-  <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/📄_Descargar_CV_Completo-8b5cf6?style=for-the-badge" alt="Descargar CV"/></a>
+  <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/Descargar_CV_Completo-8b5cf6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV"/></a>
 </p>
 
 <br/>
@@ -328,7 +310,7 @@ ubicacion: Viña del Mar, Región de Valparaíso, Chile
 formacion: Analista Programador, INACAP (ranking 4/67)
 tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Docker, Redis, Tailwind CSS
 areas: Desarrollo Android, Edge AI, Visión Computacional, Ingeniería Backend, Desarrollo Web Full-Stack, Bases de Datos, Machine Learning Aplicado, Sistemas Offline-First
-proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI), ChatMBL (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
+proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI), chatflow-ai-saas (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
 certificaciones: Título Analista Programador INACAP, Ranking 4/67, Full Stack, IA Development, Infraestructura TI, Aplicaciones Iniciales, CEO IA Google
 social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech
