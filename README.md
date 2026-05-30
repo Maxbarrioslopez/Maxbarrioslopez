@@ -9,6 +9,7 @@
   <a href="https://linkedin.com/in/maximiliano-barrios-917a3231a"><img src="https://img.shields.io/badge/LinkedIn-maximiliano--barrios-1e293b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Maxbarrioslopez"><img src="https://img.shields.io/badge/GitHub-Maxbarrioslopez-1e293b?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:maxi-e@live.com"><img src="https://img.shields.io/badge/Contacto-maxi--e%40live.com-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Contacto"/></a>
+  <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/CV-Descargar-1e293b?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV"/></a>
   <img src="https://img.shields.io/badge/%F0%9F%93%8D_Vi%C3%B1a_del_Mar,_Chile-1e293b?style=flat-square" alt="Ubicación"/>
 </p>
 
@@ -17,7 +18,7 @@
 <!-- ===== SOBRE MÍ ===== -->
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="60%" valign="top">
 
 ## Sobre mí
 
@@ -40,18 +41,18 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 - Desarrollo software de punta a punta: Android, web, backend, bases de datos e IA aplicada
 
 </td>
-<td width="35%" valign="top" align="center">
+<td width="40%" valign="top" align="center">
 
 <br/>
-<br/>
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxbarrioslopez&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=0b1120&title_color=8b5cf6&text_color=94a3b8" alt="Lenguajes más usados" width="100%"/>
+<img src="assets/logos/profile.png" alt="Maximiliano Barrios" width="160" style="border-radius: 50%; border: 3px solid #8b5cf6;"/>
 
 <br/><br/>
 
-<!-- Cita temporal hasta tener screenshot -->
-<img src="https://img.shields.io/badge/Android%20App-22c55e?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxbarrioslopez&layout=compact&theme=transparent&hide_border=true&langs_count=8&bg_color=0b1120&title_color=8b5cf6&text_color=94a3b8" alt="Lenguajes más usados" width="100%"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Android-22c55e?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
 <img src="https://img.shields.io/badge/ONNX%20Edge-8b5cf6?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
 <img src="https://img.shields.io/badge/Full%20Stack-3b82f6?style=for-the-badge&logo=typescript&logoColor=white" alt="Full Stack"/>
 
@@ -81,6 +82,10 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 
 Aplicación Android completamente offline que ejecuta segmentación de instancias, regresión de cantidad de bayas y distribución de calibre mediante modelos ONNX. Pipeline C++ personalizado con codificación RGBDT de 5 canales y fusión multi-vista A/B que reduce el MAE en un **14,4 %** (p < 2,4×10⁻²⁰). Inferencia en ~271 ms en Xiaomi 13T.
 
+<p align="center">
+  <img src="assets/demo/app_uvas_demo.gif" alt="Demo de la app Android" width="200"/>
+</p>
+
 <a href="https://github.com/Maxbarrioslopez/grape-berry-estimation-demo-v2"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
 
 </td>
@@ -95,7 +100,7 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
-Plataforma multiinquilino con pipeline RAG completo, 6 colas de trabajo asíncronas (BullMQ/Redis), 22 modelos Prisma, WebSocket en tiempo real y 14 plantillas industriales. Arquitectura monorepo modular con moderación de contenido.
+Plataforma multiinquilino con pipeline RAG completo (PDF/DOCX/CSV/HTML → fragmentación → embedding → almacenamiento → búsqueda semántica), 6 colas de trabajo asíncronas (BullMQ/Redis), 22 modelos Prisma, WebSocket en tiempo real y 14 plantillas industriales. Arquitectura monorepo modular con moderación de contenido.
 
 <a href="https://github.com/Maxbarrioslopez/chatmbl"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
 
@@ -138,6 +143,23 @@ Portafolio bilingüe con accesibilidad WCAG, datos estructurados JSON-LD (Person
 
 <br/>
 
+<h2 align="center">📱 App Android — Capturas</h2>
+
+<p align="center">
+  <sub>Flujo completo: login → formulario de lote → captura → inferencia → resultado → historial</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/03_login_modo_demo.webp" alt="Login" width="140"/>
+  <img src="assets/screenshots/09_lote_formulario_vacio.webp" alt="Formulario vacío" width="140"/>
+  <img src="assets/screenshots/11_lote_formulario_completo.webp" alt="Formulario completo" width="140"/>
+  <img src="assets/screenshots/15_proceso_resultado_racimo_completo.webp" alt="Resultado inferencia" width="140"/>
+  <img src="assets/screenshots/16_proceso_detalle_metricas_racimo.webp" alt="Métricas del racimo" width="140"/>
+  <img src="assets/screenshots/19_historial_lotes.webp" alt="Historial" width="140"/>
+</p>
+
+<br/>
+
 <!-- ===== INVESTIGACIÓN ===== -->
 <h2 align="center">📄 Investigación</h2>
 
@@ -159,6 +181,72 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 - Validado en **548 imágenes** de **12 variedades** de uva de mesa
 
 </blockquote>
+
+<br/>
+
+<!-- ===== CERTIFICACIONES ===== -->
+<h2 align="center">🎓 Certificaciones</h2>
+
+<br/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+  <a href="assets/certificates/egreso.pdf">
+    <img src="assets/certificates/previews/egreso.jpg" alt="Título INACAP" width="100%"/>
+    <br/><sub><b>Título Analista Programador</b><br/>INACAP</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/ranking_de_egreso.pdf">
+    <img src="assets/certificates/previews/ranking-egreso.jpg" alt="Ranking de egreso" width="100%"/>
+    <br/><sub><b>Ranking 4/67</b><br/>Mejor egresado</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/nota_Egreso.pdf">
+    <img src="assets/certificates/previews/nota-egreso.jpg" alt="Nota de egreso" width="100%"/>
+    <br/><sub><b>Nota de Egreso</b><br/>Excelencia académica</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/certificado_fullstack.pdf">
+    <img src="assets/certificates/previews/fullstack.jpg" alt="Full Stack" width="100%"/>
+    <br/><sub><b>Desarrollo Full Stack</b><br/>Certificación</sub>
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+  <a href="assets/certificates/certificado_ia_development.pdf">
+    <img src="assets/certificates/previews/ia-development.jpg" alt="IA Development" width="100%"/>
+    <br/><sub><b>IA Development</b><br/>Inteligencia Artificial</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/certificado_Ti.pdf">
+    <img src="assets/certificates/previews/infraestructura-ti.jpg" alt="Infraestructura TI" width="100%"/>
+    <br/><sub><b>Infraestructura TI</b><br/>Tecnologías de Información</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/certificado_appiniciales.pdf">
+    <img src="assets/certificates/previews/apps-iniciales.jpg" alt="Apps Iniciales" width="100%"/>
+    <br/><sub><b>Aplicaciones Iniciales</b><br/>Desarrollo de apps</sub>
+  </a>
+</td>
+<td align="center" width="25%">
+  <a href="assets/certificates/certificado_ceo.pdf">
+    <img src="assets/certificates/previews/seo-ia-google.jpg" alt="CEO IA Google" width="100%"/>
+    <br/><sub><b>CEO IA Google</b><br/>SEO + Inteligencia Artificial</sub>
+  </a>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/📄_Descargar_CV_Completo-8b5cf6?style=for-the-badge" alt="Descargar CV"/></a>
+</p>
 
 <br/>
 
@@ -202,7 +290,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
   <a href="https://mbarrios.tech"><img src="https://img.shields.io/badge/Portafolio-mbarrios.tech-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
   <a href="https://linkedin.com/in/maximiliano-barrios-917a3231a"><img src="https://img.shields.io/badge/LinkedIn-Conectar-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:maxi-e@live.com"><img src="https://img.shields.io/badge/Contacto-Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contacto"/></a>
-  <a href="https://mbarrios.tech/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/Descargar_CV-8b5cf6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Descargar CV"/></a>
+  <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/CV_Completo-8b5cf6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
 </p>
 
 <p align="center">
@@ -219,6 +307,8 @@ tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeSc
 areas: Desarrollo Android, Edge AI, Visión Computacional, Ingeniería Backend, Desarrollo Web Full-Stack, Bases de Datos, Machine Learning Aplicado, Sistemas Offline-First
 proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI), ChatMBL (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
+certificaciones: Título Analista Programador INACAP, Ranking 4/67, Full Stack, IA Development, Infraestructura TI, Aplicaciones Iniciales, CEO IA Google
 social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech
 email: maxi-e@live.com
+cv: assets/certificates/cv_maxi_barrios.pdf
 -->
