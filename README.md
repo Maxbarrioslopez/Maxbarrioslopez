@@ -83,10 +83,13 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 Aplicación Android completamente offline que ejecuta segmentación de instancias, regresión de cantidad de bayas y distribución de calibre mediante modelos ONNX. Pipeline C++ personalizado con codificación RGBDT de 5 canales y fusión multi-vista A/B que reduce el MAE en un **14,4 %** (p < 2,4×10⁻²⁰). Inferencia en ~271 ms en Xiaomi 13T.
 
 <p align="center">
-  <img src="assets/demo/app_uvas_demo.gif" alt="Demo de la app Android" width="200"/>
+  <img src="assets/demo/app_uvas_labeled_demo.gif" alt="Demo de la app Android" width="180"/>
 </p>
 
-<a href="https://github.com/Maxbarrioslopez/grape-berry-estimation-demo-v2"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
+<p align="center">
+  <a href="assets/diagrams/pipeline_arquitectura.svg"><img src="https://img.shields.io/badge/📐_Ver_Arquitectura-1e293b?style=flat-square" alt="Arquitectura"/></a>
+  <a href="https://github.com/Maxbarrioslopez/grape-berry-estimation-demo-v2"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square" alt="Explorar"/></a>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -146,16 +149,36 @@ Portafolio bilingüe con accesibilidad WCAG, datos estructurados JSON-LD (Person
 <h2 align="center">📱 App Android — Capturas</h2>
 
 <p align="center">
-  <sub>Flujo completo: login → formulario de lote → captura → inferencia → resultado → historial</sub>
+  <sub>Flujo completo: acuerdo → login → formulario → captura → inferencia → métricas → historial</sub>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/03_login_modo_demo.webp" alt="Login" width="140"/>
-  <img src="assets/screenshots/09_lote_formulario_vacio.webp" alt="Formulario vacío" width="140"/>
-  <img src="assets/screenshots/11_lote_formulario_completo.webp" alt="Formulario completo" width="140"/>
-  <img src="assets/screenshots/15_proceso_resultado_racimo_completo.webp" alt="Resultado inferencia" width="140"/>
-  <img src="assets/screenshots/16_proceso_detalle_metricas_racimo.webp" alt="Métricas del racimo" width="140"/>
-  <img src="assets/screenshots/19_historial_lotes.webp" alt="Historial" width="140"/>
+  <img src="assets/demo/app_uvas_full_demo.gif" alt="Demo completa 10 pasos" width="160"/>
+  <img src="assets/screenshots/15_proceso_resultado_racimo_completo.webp" alt="Inferencia resultado" width="146"/>
+  <img src="assets/screenshots/16_proceso_detalle_metricas_racimo.webp" alt="Métricas del racimo" width="146"/>
+  <img src="assets/screenshots/19_historial_lotes.webp" alt="Historial" width="146"/>
+  <img src="assets/screenshots/20_historial_detalle_lote.webp" alt="Detalle lote" width="146"/>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/"><img src="https://img.shields.io/badge/📸_Ver_todas_las_capturas_(22)-1e293b?style=flat-square" alt="Todas las capturas"/></a>
+</p>
+
+<br/>
+
+<!-- ===== ARQUITECTURA ===== -->
+<h2 align="center">🏗️ Arquitectura del Pipeline</h2>
+
+<br/>
+
+<p align="center">
+  <a href="assets/diagrams/pipeline_arquitectura.svg">
+    <img src="assets/diagrams/pipeline_arquitectura.svg" alt="Arquitectura del pipeline Android" width="100%"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Arquitectura completa: Kotlin UI → JNI Bridge → C++ Pipeline → ONNX Runtime → Room DB. Diseñado para operación offline total en dispositivos Android de gama media.</sub>
 </p>
 
 <br/>
