@@ -87,7 +87,7 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 
 Aplicación Android completamente offline que ejecuta segmentación de instancias, regresión de cantidad de bayas y distribución de calibre mediante modelos ONNX. Pipeline C++ personalizado con codificación RGBDT de 5 canales y fusión multi-vista A/B que reduce el MAE en un **14,4 %** (p < 2,4×10⁻²⁰). Inferencia en ~271 ms en Xiaomi 13T.
 
-<sub>⚠️ Este repositorio opera bajo **acuerdo académico (NDA)**. El código y modelos son de acceso restringido para fines de investigación y validación. Ver repositorio para términos.</sub>
+<sub>⚠️ **Confidencial por contrato (NDA).** Este repositorio contiene código propietario desarrollado bajo acuerdo de confidencialidad con **ScaleAI / Anomaly**. Se publica exclusivamente como demostración técnica para fines de reclutamiento y validación académica. No está autorizado su uso, reproducción o distribución comercial.</sub>
 
 <p align="center">
   <img src="assets/demo/app_uvas_labeled_demo.gif" alt="Demo de la app Android" width="180"/>
@@ -256,6 +256,22 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
   </a>
 </td>
 </tr>
+<tr>
+<td align="center" width="25%">
+  <a href="assets/certificates/carta_recomendacion.pdf">
+    <img src="assets/certificates/previews/carta-recomendacion.jpg" alt="Carta recomendación" width="100%"/>
+    <br/><sub><b>Carta Recomendación</b><br/>ScaleAI Lab — Tech Lead</sub>
+  </a>
+</td>
+<td align="center" width="25%" colspan="3">
+  <br/><br/>
+  <sub><i>"Maximiliano demostró ser una persona responsable, comprometida y con excelente disposición... capacidad de adaptarse, desarrollar soluciones y abordar distintos desafíos técnicos"</i></sub>
+  <br/>
+  <sub><b>Matías Soto Mejías</b> — Tech Lead, ScaleAI Lab</sub>
+  <br/>
+  <sub><a href="assets/certificates/carta_recomendacion.pdf">📄 Abrir carta completa</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -328,7 +344,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
   <a href="https://linkedin.com/in/maximiliano-barrios-917a3231a"><img src="https://img.shields.io/badge/LinkedIn-Conectar-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:maxi-e@live.com"><img src="https://img.shields.io/badge/Contacto-Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contacto"/></a>
   <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/CV_Completo-8b5cf6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
-  <a href="https://wa.me/56912345678?text=Hola%20Maximiliano%2C%20vi%20tu%20perfil%20de%20GitHub"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://wa.me/56979802976?text=Hola%20Maximiliano%2C%20vi%20tu%20perfil%20de%20GitHub"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <p align="center">
@@ -347,7 +363,8 @@ proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI, NDA/academic), chatflow
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
 certificaciones: Título Analista Programador INACAP, Ranking 4/67, Full Stack, IA Development, Infraestructura TI, Aplicaciones Iniciales, CEO IA Google
 social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech, WhatsApp (solicitar número)
-whatsapp: https://wa.me/56912345678
+whatsapp: https://wa.me/56979802976
 email: maxi-e@live.com
 cv: assets/certificates/cv_maxi_barrios.pdf
+carta_recomendacion: assets/certificates/carta_recomendacion.pdf (ScaleAI Lab - Matías Soto Mejías)
 -->
