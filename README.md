@@ -44,25 +44,22 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 <td width="40%" valign="top" align="center">
 
 <br/>
-<img src="assets/logos/profile.png" alt="Maximiliano Barrios" width="160" style="border-radius: 50%; border: 3px solid #8b5cf6;"/>
-
-<br/>
 
 <img src="https://img.shields.io/github/followers/Maxbarrioslopez?label=Seguidores&style=for-the-badge&logo=github&logoColor=white&color=8b5cf6" alt="Seguidores"/>
 <img src="https://img.shields.io/github/stars/Maxbarrioslopez?label=Estrellas&style=for-the-badge&logo=github&logoColor=white&color=8b5cf6" alt="Estrellas"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMaxbarrioslopez&query=%24.public_repos&label=Repos&style=for-the-badge&color=8b5cf6&logo=github&logoColor=white" alt="Repositorios"/>
 
 <br/><br/>
 
+<sub><b>Stack principal</b></sub><br/>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-<img src="https://img.shields.io/badge/ONNX_Runtime-8B5CF6?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/ONNX_Runtime-8B5CF6?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TS"/>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PG"/>
 
 </td>
 </tr>
@@ -90,6 +87,8 @@ Actualmente en **ScaleAI / Anomaly**, desarrollando un sistema offline de análi
 
 Aplicación Android completamente offline que ejecuta segmentación de instancias, regresión de cantidad de bayas y distribución de calibre mediante modelos ONNX. Pipeline C++ personalizado con codificación RGBDT de 5 canales y fusión multi-vista A/B que reduce el MAE en un **14,4 %** (p < 2,4×10⁻²⁰). Inferencia en ~271 ms en Xiaomi 13T.
 
+<sub>⚠️ Este repositorio opera bajo **acuerdo académico (NDA)**. El código y modelos son de acceso restringido para fines de investigación y validación. Ver repositorio para términos.</sub>
+
 <p align="center">
   <img src="assets/demo/app_uvas_labeled_demo.gif" alt="Demo de la app Android" width="180"/>
 </p>
@@ -102,13 +101,15 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://img.shields.io/badge/02-7c3aed?style=flat-square"/> ChatMBL — SaaS de Chatbots IA
-##### Next.js · RAG · Multiinquilino
+### <img src="https://img.shields.io/badge/02-7c3aed?style=flat-square"/> Chatflow AI — SaaS de Chatbots
+##### Next.js · RAG · Multiinquilino · Redis
 
 <img src="https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/BullMQ-000000?style=flat-square&logo=bullmq&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
 Plataforma multiinquilino con pipeline RAG completo (PDF/DOCX/CSV/HTML → fragmentación → embedding → almacenamiento → búsqueda semántica), 6 colas de trabajo asíncronas (BullMQ/Redis), 22 modelos Prisma, WebSocket en tiempo real y 14 plantillas industriales. Arquitectura monorepo modular con moderación de contenido.
@@ -269,19 +270,35 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 <br/>
 
 <p align="center">
+  <!-- Mobile & Edge AI -->
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JNI-6DB33F?style=for-the-badge&logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/ONNX_Runtime-8B5CF6?style=for-the-badge&logo=onnx&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <br/>
+  <!-- Frontend -->
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <br/>
+  <!-- Backend & DB -->
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+  <br/>
+  <!-- DevOps & Tools -->
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
 <br/>
@@ -294,7 +311,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
 <p align="center">
   <a href="https://github.com/Maxbarrioslopez"><img src="https://img.shields.io/github/followers/Maxbarrioslopez?label=Seguidores&style=for-the-badge&logo=github&logoColor=white&color=1e293b" alt="Seguidores"/></a>
   <a href="https://github.com/Maxbarrioslopez"><img src="https://img.shields.io/github/stars/Maxbarrioslopez?label=Estrellas&style=for-the-badge&logo=github&logoColor=white&color=1e293b" alt="Estrellas"/></a>
-  <a href="https://github.com/Maxbarrioslopez?tab=repositories"><img src="https://img.shields.io/badge/Repos-29-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/></a>
+  <a href="https://github.com/Maxbarrioslopez?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMaxbarrioslopez&query=%24.public_repos&label=Repos&style=for-the-badge&color=1e293b&logo=github&logoColor=white" alt="Repositorios"/></a>
   <a href="https://github.com/Maxbarrioslopez/Maxbarrioslopez/commits/main"><img src="https://img.shields.io/github/last-commit/Maxbarrioslopez/Maxbarrioslopez?label=%C3%9Altimo%20commit&style=for-the-badge&color=1e293b&logo=github&logoColor=white" alt="Último commit"/></a>
 </p>
 
@@ -311,6 +328,7 @@ Sistema Android completamente offline para análisis de racimos de uva mediante 
   <a href="https://linkedin.com/in/maximiliano-barrios-917a3231a"><img src="https://img.shields.io/badge/LinkedIn-Conectar-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:maxi-e@live.com"><img src="https://img.shields.io/badge/Contacto-Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contacto"/></a>
   <a href="assets/certificates/cv_maxi_barrios.pdf"><img src="https://img.shields.io/badge/CV_Completo-8b5cf6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
+  <a href="https://wa.me/56912345678?text=Hola%20Maximiliano%2C%20vi%20tu%20perfil%20de%20GitHub"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <p align="center">
@@ -325,10 +343,11 @@ ubicacion: Viña del Mar, Región de Valparaíso, Chile
 formacion: Analista Programador, INACAP (ranking 4/67)
 tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, Redis, Tailwind CSS, Mongoose
 areas: Desarrollo Android, Edge AI, Visión Computacional, Ingeniería Backend, Desarrollo Web Full-Stack, Bases de Datos, Machine Learning Aplicado, Sistemas Offline-First
-proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI), chatflow-ai-saas (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
+proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI, NDA/academic), chatflow-ai-saas (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
 certificaciones: Título Analista Programador INACAP, Ranking 4/67, Full Stack, IA Development, Infraestructura TI, Aplicaciones Iniciales, CEO IA Google
-social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech
+social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech, WhatsApp (solicitar número)
+whatsapp: https://wa.me/56912345678
 email: maxi-e@live.com
 cv: assets/certificates/cv_maxi_barrios.pdf
 -->
