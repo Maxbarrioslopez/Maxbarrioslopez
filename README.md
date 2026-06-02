@@ -95,7 +95,7 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 
 <p align="center">
   <a href="assets/diagrams/pipeline_arquitectura.svg"><img src="https://img.shields.io/badge/Ver_Arquitectura-1e293b?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="Arquitectura"/></a>
-  <a href="https://github.com/Maxbarrioslopez/grape-berry-estimation-demo-v2"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square" alt="Explorar"/></a>
+  <img src="https://img.shields.io/badge/Confidencial_NDA-1e293b?style=flat-square&logo=lock&logoColor=white" alt="Confidencial NDA"/>
 </p>
 
 </td>
@@ -114,8 +114,6 @@ Aplicación Android completamente offline que ejecuta segmentación de instancia
 
 Plataforma multiinquilino con pipeline RAG completo (PDF/DOCX/CSV/HTML → fragmentación → embedding → almacenamiento → búsqueda semántica), 6 colas de trabajo asíncronas (BullMQ/Redis), 22 modelos Prisma, WebSocket en tiempo real y 14 plantillas industriales. Arquitectura monorepo modular con moderación de contenido.
 
-<a href="https://github.com/Maxbarrioslopez/chatflow-ai-saas"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
-
 </td>
 </tr>
 <tr>
@@ -132,8 +130,6 @@ Plataforma multiinquilino con pipeline RAG completo (PDF/DOCX/CSV/HTML → fragm
 
 Sistema full-stack de control de inventario y costos con motor de flujos de trabajo RBAC (5 roles), bus de notificaciones en tiempo real, generación de reportes Excel/PDF y despliegue Docker Compose. 18 modelos Prisma en 14 módulos REST.
 
-<a href="https://github.com/Maxbarrioslopez/panol-digital"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
-
 </td>
 <td width="50%" valign="top">
 
@@ -146,8 +142,6 @@ Sistema full-stack de control de inventario y costos con motor de flujos de trab
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 
 Portafolio bilingüe con accesibilidad WCAG, datos estructurados JSON-LD (Person, WebSite, FAQPage, CollectionPage), escena 3D interactiva, búsqueda Ctrl+K, galería de certificados con previsualización PDF y metadatos SEO generados desde el servidor.
-
-<a href="https://github.com/Maxbarrioslopez/portafolio"><img src="https://img.shields.io/badge/→_Explorar-1e293b?style=flat-square"/></a>
 
 </td>
 </tr>
@@ -359,7 +353,7 @@ ubicacion: Viña del Mar, Región de Valparaíso, Chile
 formacion: Analista Programador, INACAP (ranking 4/67)
 tecnologias: Kotlin, Android, C++, ONNX Runtime, OpenCV, JNI/NDK, Python, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, Redis, Tailwind CSS, Mongoose
 areas: Desarrollo Android, Edge AI, Visión Computacional, Ingeniería Backend, Desarrollo Web Full-Stack, Bases de Datos, Machine Learning Aplicado, Sistemas Offline-First
-proyectos: grape-berry-estimation-demo-v2 (ONNX/C++/JNI, NDA/academic), chatflow-ai-saas (RAG/SaaS), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
+proyectos: Análisis de Racimos de Uva (ONNX/C++/JNI, NDA/confidencial), Chatflow AI SaaS (RAG), Pañol Digital (ERP Industrial), Portafolio (mbarrios.tech)
 investigacion: Manuscrito en preparación para envío a revista científica (2026) — Inferencia en Dispositivo para Visión Computacional Agrícola
 certificaciones: Título Analista Programador INACAP, Ranking 4/67, Full Stack, IA Development, Infraestructura TI, Aplicaciones Iniciales, CEO IA Google
 social: https://linkedin.com/in/maximiliano-barrios-917a3231a, https://mbarrios.tech, WhatsApp (solicitar número)
