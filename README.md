@@ -8,6 +8,8 @@ Construyo y mantengo aplicaciones web en producción con **TypeScript, React y N
 
 [LinkedIn](https://www.linkedin.com/in/maximiliano-barrios-dev/) · [maxi-e@live.com](mailto:maxi-e@live.com) · [WhatsApp +56 9 7980 2976](https://wa.me/56979802976)
 
+[Proyectos](#proyectos-destacados) · [Experiencia](#experiencia-profesional) · [Formación](#formación) · [CV y referencia](#cv-y-referencia)
+
 ## Proyectos destacados
 
 ### EspartanosHub · CRM, reservas y automatización
@@ -16,21 +18,49 @@ Desde 2025 desarrollo y mantengo esta plataforma en producción para Espartanos 
 
 ![Flujo conceptual de EspartanosHub. Los leads de Meta y las reservas alimentan el CRM y la operación. La plataforma sincroniza eventos con Google Calendar y envía notificaciones.](espartanoshub-integraciones.svg)
 
+### Aplicación Android para estimación de calibre y conteo de uvas
+
+Durante mi práctica en **ScaleAI Lab** desarrollé componentes de una aplicación Android para capturar imágenes en terreno, estimar el calibre y contar uvas. Integré **OpenCV y ONNX Runtime** para procesar imágenes y ejecutar los modelos en el dispositivo. Trabajé con **Kotlin, Room/SQLite y WorkManager** para mantener la operación sin conexión y gestionar tareas en segundo plano.
+
+*Diagrama conceptual del procesamiento de imágenes y la inferencia local.*
+
+```mermaid
+flowchart TD
+    A[Captura de imágenes en Android] --> B[Procesamiento con OpenCV]
+    B --> C[Inferencia local con ONNX Runtime]
+    C --> D[Estimación de calibre y conteo]
+    D --> E[Persistencia local con Room y SQLite]
+```
+
 ### Zona Cero Garage · Reservas y seguimiento de servicios
 
-Desarrollé un sistema de reservas y seguimiento de servicios de detailing, con panel administrativo, autenticación, validación de datos y controles de acceso. **Next.js · TypeScript · Supabase/PostgreSQL.** [Ver repositorio](https://github.com/Maxbarrioslopez/web_detailing)
+Desarrollé un sistema de reservas y seguimiento de servicios de detailing, con panel administrativo, autenticación, validación de datos y controles de acceso.
+
+**Next.js · TypeScript · Supabase/PostgreSQL**
+
+[Ver código](https://github.com/Maxbarrioslopez/web_detailing) · [Ver arquitectura](https://github.com/Maxbarrioslopez/web_detailing/blob/main/docs/ARCHITECTURE.md)
+
+<a href="https://github.com/Maxbarrioslopez/web_detailing"><img src="https://raw.githubusercontent.com/Maxbarrioslopez/web_detailing/main/src/assets/brand/logo_auto2.jpg" width="280" alt="Imagen de marca usada en el sitio de Zona Cero Garage"></a>
+
+*Imagen del repositorio público de Zona Cero Garage.*
 
 ### MaxCleaner · Diagnóstico y mantenimiento de Linux
 
-Construí una herramienta de escritorio y línea de comandos que inspecciona metadatos, permisos y marcas de tiempo, y exporta reportes en texto y JSON. **Python · Qt · Linux.** [Ver repositorio](https://github.com/Maxbarrioslopez/linux-cleaner)
+Construí una herramienta de escritorio y línea de comandos que inspecciona metadatos, permisos y marcas de tiempo, y exporta reportes en texto y JSON. La CLI permite simular una limpieza antes de aplicar cambios.
 
-### Aplicación Android para estimación de calibre y conteo de uvas
+**Python · Qt · Linux**
 
-En ScaleAI Lab trabajé en una aplicación agrícola que procesa imágenes y ejecuta inferencia en el dispositivo, incluso sin conexión. Usé **Kotlin, OpenCV y ONNX Runtime**, con **Room/SQLite** para la persistencia local y **WorkManager** para tareas en segundo plano.
+[Ver código](https://github.com/Maxbarrioslopez/linux-cleaner) · [Ver ejemplo de escaneo y reportes](https://github.com/Maxbarrioslopez/linux-cleaner#-guía-de-uso-forense)
 
 ### Sistema Digital de Retiro de Beneficios
 
 Proyecto académico de 2025. Levanté requerimientos y modelé procesos con **UML y BPMN**. Diseñé una arquitectura de microservicios y un flujo de trazabilidad con códigos QR para gestionar retiros, stock y documentos.
+
+### Nexus IRL · Accesibilidad y SEO local
+
+Proyecto web público con **Next.js y TypeScript**. El repositorio documenta ajustes de contraste y tamaño de texto, datos estructurados `LocalBusiness`, sitemap y contenido orientado a Rancagua.
+
+[Ver repositorio de Nexus IRL](https://github.com/Maxbarrioslopez/nexus-ir)
 
 ## Experiencia profesional
 
@@ -63,3 +93,8 @@ Proyecto académico de 2025. Levanté requerimientos y modelé procesos con **UM
 | Relaciones Laborales y Liderazgo | SENCE | | |
 
 **Idiomas:** español nativo e inglés para lectura técnica. **Licencia de conducir:** clase B.
+
+## CV y referencia
+
+- [Solicitar mi CV actualizado](mailto:maxi-e@live.com?subject=Solicitud%20de%20CV)
+- Carta de recomendación profesional de **ScaleAI Lab** disponible a solicitud.
