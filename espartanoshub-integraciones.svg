@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="t d">
+  <title id="t">Cómo se conectan los procesos de EspartanosHub</title>
+  <desc id="d">Los leads de Meta y las reservas entran a EspartanosHub mediante APIs, OAuth 2.0 y webhooks. La plataforma centraliza CRM y operaciones, sincroniza eventos con Google Calendar y envía notificaciones. Los flujos incluyen validación, auditoría y reintentos.</desc>
+  <rect width="1200" height="336" rx="20" fill="#101d30"/>
+  <g font-family="system-ui,Segoe UI,sans-serif">
+    <text x="42" y="62" fill="#f1f6fa" font-size="33" font-weight="720">EspartanosHub · Integraciones en producción</text>
+    <g fill="#192d43" stroke="#345269" stroke-width="2"><rect x="42" y="98" width="310" height="145" rx="12"/><rect x="445" y="98" width="310" height="145" rx="12"/><rect x="848" y="98" width="310" height="145" rx="12"/></g>
+    <g fill="#a2eee2" font-size="25" font-weight="700"><text x="62" y="140">Entradas</text><text x="465" y="140">Plataforma</text><text x="868" y="140">Resultados</text></g>
+    <g fill="#d4e3ed" font-size="22"><text x="62" y="179">Meta Lead Ads</text><text x="62" y="214">Reservas de clientes</text><text x="465" y="179">NestJS y MariaDB</text><text x="465" y="214">CRM, reservas y operaciones</text><text x="868" y="179">Eventos en Google Calendar</text><text x="868" y="214">Notificaciones y correos</text></g>
+    <g stroke="#89e2d4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M369 171h58m-10-10 10 10-10 10"/><path d="M772 171h58m-10-10 10 10-10 10"/></g>
+    <text x="42" y="292" fill="#a7bbc9" font-size="22">APIs, OAuth 2.0 y webhooks · Validación, auditoría y reintentos</text>
+  </g>
+</svg>
