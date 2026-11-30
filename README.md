@@ -18,18 +18,20 @@ Desde 2025 desarrollo y mantengo esta plataforma en producción para Espartanos 
 
 ![Flujo conceptual de EspartanosHub. Los leads de Meta y las reservas alimentan el CRM y la operación. La plataforma sincroniza eventos con Google Calendar y envía notificaciones.](espartanoshub-integraciones.svg)
 
-### Aplicación Android para estimación de calibre y conteo de uvas
+### Sistema Android Edge AI — Estimación de Uvas
 
-Durante mi práctica en **ScaleAI Lab** desarrollé componentes de una aplicación Android para capturar imágenes en terreno, estimar el calibre y contar uvas. Integré **OpenCV y ONNX Runtime** para procesar imágenes y ejecutar los modelos en el dispositivo. Trabajé con **Kotlin, Room/SQLite y WorkManager** para mantener la operación sin conexión y gestionar tareas en segundo plano.
+Durante mi práctica en **ScaleAI Lab** desarrollé componentes de una aplicación Android para estimar el calibre y la cantidad de bayas en terreno. La app ejecuta la inferencia en el teléfono y puede operar sin conexión.
 
-*Diagrama conceptual del procesamiento de imágenes y la inferencia local.*
+- **Captura y procesamiento.** Integración de Kotlin con C++ mediante JNI y procesamiento de imágenes con OpenCV.
+- **Inferencia local.** Modelos ONNX para segmentar bayas y estimar conteo y distribución de calibre. El pipeline combina la codificación RGBDT de cinco canales con la fusión de las vistas A/B del racimo.
+- **Operación offline.** Persistencia con Room/SQLite y tareas en segundo plano con WorkManager.
 
 ```mermaid
-flowchart TD
-    A[Captura de imágenes en Android] --> B[Procesamiento con OpenCV]
+flowchart LR
+    A[Captura A/B en Android] --> B[OpenCV y JNI/C++]
     B --> C[Inferencia local con ONNX Runtime]
-    C --> D[Estimación de calibre y conteo]
-    D --> E[Persistencia local con Room y SQLite]
+    C --> D[Fusión de vistas y estimación]
+    D --> E[Almacenamiento local con Room]
 ```
 
 ### Zona Cero Garage · Reservas y seguimiento de servicios
@@ -52,9 +54,9 @@ Construí una herramienta de escritorio y línea de comandos que inspecciona met
 
 [Ver código](https://github.com/Maxbarrioslopez/linux-cleaner) · [Ver ejemplo de escaneo y reportes](https://github.com/Maxbarrioslopez/linux-cleaner#-guía-de-uso-forense)
 
-### Sistema Digital de Retiro de Beneficios
+### TMLUC — Sistema Digital de Retiro de Beneficios
 
-Proyecto académico de 2025. Levanté requerimientos y modelé procesos con **UML y BPMN**. Diseñé una arquitectura de microservicios y un flujo de trazabilidad con códigos QR para gestionar retiros, stock y documentos.
+Proyecto académico de 2025. Levanté requerimientos y modelé procesos con **UML y BPMN**. Diseñé una arquitectura de microservicios con módulos de tótem, portería y RR. HH. El flujo usa códigos QR para validar el retiro y dar trazabilidad al stock y los documentos.
 
 ### Nexus IRL · Accesibilidad y SEO local
 
@@ -96,5 +98,6 @@ Proyecto web público con **Next.js y TypeScript**. El repositorio documenta aju
 
 ## CV y referencia
 
-- [Solicitar mi CV actualizado](mailto:maxi-e@live.com?subject=Solicitud%20de%20CV)
+- [Descargar CV en PDF](assets/descargas/cv_maxi_barrios.pdf)
+- [Descargar carta de presentación en Word](assets/descargas/carta-presentacion.docx)
 - Carta de recomendación profesional de **ScaleAI Lab** disponible a solicitud.
