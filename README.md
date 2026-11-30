@@ -4,9 +4,11 @@
 
 **Desarrollador full stack y Analista Programador titulado de INACAP · Viña del Mar, Chile**
 
-Construyo y mantengo aplicaciones web en producción con **TypeScript, React y NestJS**. Mi trabajo incluye APIs REST, integraciones y automatización de procesos, desde el levantamiento de requerimientos hasta las pruebas y el despliegue. También tengo experiencia en **Android con Kotlin e inferencia local** para aplicaciones que necesitan funcionar sin conexión.
+Desarrollo plataformas web full stack en producción y aplicaciones Android con inferencia local. En EspartanosHub trabajé desde el diseño de los módulos y las integraciones hasta las pruebas, el despliegue y el mantenimiento. En ScaleAI Lab trabajé con visión computacional para Android en terreno.
 
 [LinkedIn](https://www.linkedin.com/in/maximiliano-barrios-dev/) · [maxi-e@live.com](mailto:maxi-e@live.com) · [WhatsApp +56 9 7980 2976](https://wa.me/56979802976)
+
+**[Ver CV actualizado en PDF](assets/descargas/cv_maxi_barrios.pdf)**
 
 [Proyectos](#proyectos-destacados) · [Experiencia](#experiencia-profesional) · [Formación](#formación) · [CV y referencia](#cv-y-referencia)
 
@@ -14,29 +16,36 @@ Construyo y mantengo aplicaciones web en producción con **TypeScript, React y N
 
 ### EspartanosHub · CRM, reservas y automatización
 
-Desde 2025 desarrollo y mantengo esta plataforma en producción para Espartanos SpA. Implementé módulos de CRM, clientes, reservas y operaciones con **React, TypeScript, NestJS y MariaDB**. Integré Meta Lead Ads y Google Calendar con APIs, OAuth 2.0, Make y webhooks. Añadí permisos por rol, auditoría y reintentos para que los flujos puedan recuperarse ante fallas. El proyecto incluye pruebas unitarias, de integración y de punta a punta, CI/CD con GitHub Actions y despliegue con cPanel, Apache y Passenger.
+**En producción desde 2025 · React · TypeScript · NestJS · MariaDB**
+
+Desarrollo y mantengo EspartanosHub para Espartanos SpA. La plataforma conecta el seguimiento comercial con la gestión de clientes, reservas y operaciones.
+
+- **Arquitectura.** Monorepo con frontend en React, API REST en NestJS y persistencia con TypeORM y MariaDB.
+- **Integraciones.** Meta Lead Ads incorpora contactos al CRM y Google Calendar sincroniza eventos mediante OAuth 2.0. Make, webhooks y correos transaccionales automatizan comunicaciones.
+- **Seguridad.** Autenticación JWT, permisos por rol, gestión de sesiones y auditoría. Los webhooks incluyen validación de destinos y reintentos.
+- **Calidad y operación.** Pruebas unitarias, de integración y E2E, CI/CD con GitHub Actions y despliegue en cPanel, Apache y Passenger.
 
 ![Flujo conceptual de EspartanosHub. Los leads de Meta y las reservas alimentan el CRM y la operación. La plataforma sincroniza eventos con Google Calendar y envía notificaciones.](espartanoshub-integraciones.svg)
 
 ### Sistema Android Edge AI — Estimación de Uvas
 
-Durante mi práctica en **ScaleAI Lab** desarrollé componentes de una aplicación Android para estimar el calibre y la cantidad de bayas en terreno. La app ejecuta la inferencia en el teléfono y puede operar sin conexión.
+**ScaleAI Lab · 2026 · Kotlin · OpenCV · ONNX Runtime**
+
+Durante mi práctica desarrollé componentes de una aplicación Android para estimar el calibre y la cantidad de bayas en terreno. La app ejecuta la inferencia en el teléfono y puede operar sin conexión.
 
 - **Captura y procesamiento.** Integración de Kotlin con C++ mediante JNI y procesamiento de imágenes con OpenCV.
 - **Inferencia local.** Modelos ONNX para segmentar bayas y estimar conteo y distribución de calibre. El pipeline combina la codificación RGBDT de cinco canales con la fusión de las vistas A/B del racimo.
 - **Operación offline.** Persistencia con Room/SQLite y tareas en segundo plano con WorkManager.
 
-```mermaid
-flowchart LR
-    A[Captura A/B en Android] --> B[OpenCV y JNI/C++]
-    B --> C[Inferencia local con ONNX Runtime]
-    C --> D[Fusión de vistas y estimación]
-    D --> E[Almacenamiento local con Room]
-```
+<p align="center">
+  <img src="assets/demo/app_uvas_labeled_demo.gif" width="230" alt="Demo de la app Android con conteo y distribución de calibre a partir de las vistas del racimo.">
+</p>
+
+<p align="center"><em>Demo con datos de ejemplo. La app muestra el conteo, la distribución de calibre y el estado del lote.</em></p>
 
 ### Zona Cero Garage · Reservas y seguimiento de servicios
 
-Desarrollé un sistema de reservas y seguimiento de servicios de detailing, con panel administrativo, autenticación, validación de datos y controles de acceso.
+Desarrollé el flujo de reservas y seguimiento de servicios de detailing, además del panel administrativo para gestionar las solicitudes. Implementé autenticación, validación de datos y controles de acceso al panel.
 
 **Next.js · TypeScript · Supabase/PostgreSQL**
 
@@ -98,6 +107,6 @@ Proyecto web público con **Next.js y TypeScript**. El repositorio documenta aju
 
 ## CV y referencia
 
-- [Descargar CV en PDF](assets/descargas/cv_maxi_barrios.pdf)
+- [Descargar CV en PDF](assets/descargas/cv_maxi_barrios.pdf?raw=true)
 - [Descargar carta de presentación en Word](assets/descargas/carta-presentacion.docx)
 - Carta de recomendación profesional de **ScaleAI Lab** disponible a solicitud.
